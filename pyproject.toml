@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clinic-followup-assistant"
+version = "0.1.0"
+description = "Simulated demo of Persian clinic follow-up logic: check-in scheduling, prioritised queue, check-in messages, keyword alerts for human review. Fake data only, no medical advice."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Pooya Haghighi" }]
+keywords = ["persian", "farsi", "clinic", "follow-up", "demo", "simulation"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
