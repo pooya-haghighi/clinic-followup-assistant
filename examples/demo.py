@@ -30,8 +30,9 @@ for task in prioritize_tasks(tasks, TODAY):
     print(f"  {task.patient_id} | {task.label} | سررسید {task.due_date} | {task.status(TODAY)}")
 print("خلاصه:", summarize_tasks(tasks, TODAY))
 
-print("\nپیام پیگیری نمونه:")
+print("\nپیام پیگیری نمونه (فارسی و انگلیسی):")
 print(" ", render_checkin_message("سارا (دمو)", "کلینیک نمونه", 3))
+print(" ", render_checkin_message("Sara (demo)", "Sample Clinic", 3, language="en"))
 
 print("\nبررسی پاسخ‌های ساختگی:")
 for reply in ("امروز بهترم، ممنون", "درد شدید دارم", "از دیشب خونريزي شديد دارم"):
